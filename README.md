@@ -1,7 +1,8 @@
 <div align="center">
   <!-- <img src="https://github.com/sergioescala.png" width="110" style="border-radius:50%"/> -->
   <h1>Sergio</h1>
-  <p>Engineering Manager &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; AI Enthusiast</p>
+  <p>Senior Engineering Manager &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; AI Enthusiast</p>
+  <p>🇨🇱 Chile &nbsp;·&nbsp; EM @Haulmer &nbsp;·&nbsp; ex EM @Cuprum / @Talana / @Walmart &nbsp;·&nbsp; ex TL @Falabella &nbsp;·&nbsp; ex SWE @Sodimac / @Groupon</p>
   <p>
     <a href="https://www.linkedin.com/in/sergio-escalante">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
@@ -40,6 +41,15 @@ I bridge the gap between engineering execution and business outcomes: I can go d
 
 ---
 
+### 🔭 Currently exploring
+
+- **Agentic engineering workflows** — integrating Claude, Gemini, Cursor, and GitHub Copilot across the software delivery lifecycle.
+- **MCP & AI Agents** — connecting LLMs to real engineering tooling, docs, and internal workflows to remove daily friction.
+- **High-leverage engineering teams** — measuring and improving developer experience, delivery flow, and AI adoption at scale.
+- **Lightweight web tools** — shipping fast, static-first apps and PWAs as side projects.
+
+---
+
 ### 🚀 Projects
 
 <table>
@@ -47,53 +57,65 @@ I bridge the gap between engineering execution and business outcomes: I can go d
     <td width="50%" valign="top">
       <h4>🇨🇱 ¿Pasamos a Prod?</h4>
       <p>Chilean take on the classic "Should I deploy today?" — a decision helper for devs living on the edge.</p>
-      <a href="https://pasamosaprod.pages.dev">pasamosaprod.pages.dev ↗</a>
+      <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
+      <a href="https://pasamosaprod.pages.dev">🌐 Live ↗</a>
     </td>
     <td width="50%" valign="top">
       <h4>⏱️ Todo Timer</h4>
       <p>Visualize your time, organize your tasks, and actually get things done.</p>
-      <a href="https://todo-timer.pages.dev">todo-timer.pages.dev ↗</a>
+      <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
+      <a href="https://todo-timer.pages.dev">🌐 Live ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4>🗂️ Contributions</h4>
-      <p>A curated log of my open source contributions across different projects and repositories.</p>
-      <a href="https://github.com/sergioescala/contributions">github.com/sergioescala/contributions ↗</a>
+      <p>Merged open source PRs to projects like <strong>AWS SDK</strong>, <strong>Apache Dubbo</strong>, <strong>Alibaba Arthas</strong>, <strong>Dropwizard</strong>, <strong>Transbank</strong>, and <strong>MyBatis</strong>.</p>
+      <p><sub><code>Java</code> · <code>Open Source</code></sub></p>
+      <a href="https://github.com/sergioescala/contributions">🗄️ Repo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📅 Próximo Feriado</h4>
+      <p>Mobile-first PWA to explore, calculate, and visualize official public holidays — 100% static and data-driven.</p>
+      <p><sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PWA</code></sub></p>
+      <a href="https://sergioescala.github.io/proximoferiado/">🌐 Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/proximoferiado">🗄️ Repo ↗</a>
     </td>
   </tr>
 </table>
 
 ---
 
+### 🛠 Stack
+
+| Category | Technologies |
+| :--- | :--- |
+| **AI** | OpenAI, Claude, Gemini, Cursor, GitHub Copilot, MCP, AI Agents, LangChain |
+| **Languages & Frameworks** | Java, Spring Boot, TypeScript, Next.js, React, Tailwind CSS, SQL, Bash |
+| **Cloud & Hosting** | AWS, GCP, Azure, Cloudflare Pages, GitHub Pages |
+| **Container Orchestration** | Kubernetes, Docker |
+| **Observability & Monitoring** | Grafana, Prometheus, Datadog, ELK Stack, New Relic |
+| **CI/CD** | GitHub Actions, Jenkins, GitLab CI |
+| **Databases & Caching** | PostgreSQL, MySQL, MongoDB, DynamoDB, Redis |
+| **API** | REST, OpenAPI, gRPC |
+| **Testing** | JUnit5, Mockito, Testcontainers, Vitest |
+| **Engineering Management** | Jira, Confluence |
+
+---
+
+### 🌱 Mentoring & Community
+
+I enjoy giving back to the engineering community. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/sergio-escalante) if you'd like to chat about:
+
+- **Career transitions** — moving from Senior SWE to Tech Lead or Engineering Manager.
+- **Architecture & backend systems** — microservices, Java/Spring ecosystems, and production readiness.
+- **AI in engineering teams** — practical adoption of AI tools and workflows without the hype.
+
+---
+
 ### 📬 Contact
 
-Open to help with Software Engineering — ask me about Java, Microservices, AI, or anything tech-related.
+Always open to engineering conversations — let's talk about engineering leadership, architecture, Java/microservices, AI, or anything tech-related.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-escalante)
 [![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/sergioescala)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sergioescala/contributions)
-
----
-
-### 🛠 Stack
-
-**Languages & Frameworks** — Java, Spring Boot, Spring, SQL, Bash
-
-**Cloud** — AWS, GCP, Azure
-
-**Container Orchestration** — Kubernetes, Docker
-
-**Observability & Monitoring** — Grafana, Prometheus, Datadog, ELK Stack, New Relic
-
-**CI/CD** — GitHub Actions, Jenkins, GitLab CI
-
-**Databases & Caching** — PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
-
-**API** — REST, OpenAPI, gRPC
-
-**Testing** — JUnit5, Mockito, Testcontainers
-
-**Engineering Management** — Jira, Confluence
-
-**AI** — OpenAI, LangChain
