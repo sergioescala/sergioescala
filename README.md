@@ -72,16 +72,6 @@ I bridge the gap between engineering execution and business outcomes: I can go d
 
 ---
 
-### 📬 Contact
-
-Open to help with Software Engineering — ask me about Java, Microservices, AI, or anything tech-related.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-escalante)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/sergioescala)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sergioescala/contributions)
-
----
-
 ### 🛠 Stack
 
 | Category | Technologies |
@@ -96,3 +86,13 @@ Open to help with Software Engineering — ask me about Java, Microservices, AI,
 | **API** | REST, OpenAPI, gRPC |
 | **Testing** | JUnit5, Mockito, Testcontainers, Vitest |
 | **Engineering Management** | Jira, Confluence |
+
+---
+
+### 📬 Contact
+
+Always open to engineering conversations — let's talk about engineering leadership, architecture, Java/microservices, AI, or anything tech-related.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-escalante)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/sergioescala)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sergioescala/contributions)

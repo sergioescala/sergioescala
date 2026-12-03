@@ -13,7 +13,7 @@
     </a>
     &nbsp;
     <a href="https://github.com/sergioescala/contributions">
-      <img src="https://img.shields.io/badge/Contributions-181717?style=flat-square&logo=github&logoColor=white"/>
+      <img src="https://img.shields.io/badge/Contribuciones-181717?style=flat-square&logo=github&logoColor=white"/>
     </a>
     &nbsp;
     <img src="https://komarev.com/ghpvc/?username=sergioescala&color=58a6ff&style=flat-square&label=visitas"/>
@@ -72,16 +72,6 @@ Conecto la ejecución técnica con los resultados de negocio: puedo profundizar 
 
 ---
 
-### 📬 Contacto
-
-Disponible para conversaciones de ingeniería — pregúntame sobre Java, Microservicios, AI o cualquier tema tech.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-escalante)
-[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/sergioescala)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sergioescala/contributions)
-
----
-
 ### 🛠 Stack
 
 | Categoría | Tecnologías |
@@ -96,3 +86,13 @@ Disponible para conversaciones de ingeniería — pregúntame sobre Java, Micros
 | **API** | REST, OpenAPI, gRPC |
 | **Testing** | JUnit5, Mockito, Testcontainers, Vitest |
 | **Engineering Management** | Jira, Confluence |
+
+---
+
+### 📬 Contacto
+
+Disponible para conversaciones de ingeniería — hablemos sobre liderazgo de ingeniería, arquitectura, Java/microservicios, AI o cualquier tema tech.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sergio-escalante)
+[![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=flat-square&logo=hackerrank&logoColor=white)](https://www.hackerrank.com/sergioescala)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sergioescala/contributions)
