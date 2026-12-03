@@ -58,13 +58,13 @@ Conecto la ejecución técnica con los resultados de negocio: puedo profundizar 
       <h4>🇨🇱 ¿Pasamos a Prod?</h4>
       <p>Versión chilena del clásico "¿Debería deployar hoy?" — una herramienta de decisión para devs que viven al límite.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
-      <a href="https://pasamosaprod.pages.dev">🗺️ Live ↗</a>
+      <a href="https://pasamosaprod.pages.dev">🌐 Live ↗</a>
     </td>
     <td width="50%" valign="top">
       <h4>⏱️ Todo Timer</h4>
       <p>Visualiza tu tiempo, organiza tus tareas y realmente haz las cosas.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
-      <a href="https://todo-timer.pages.dev">🗺️ Live ↗</a>
+      <a href="https://todo-timer.pages.dev">🌐 Live ↗</a>
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ Conecto la ejecución técnica con los resultados de negocio: puedo profundizar 
       <h4>📅 Próximo Feriado</h4>
       <p>PWA mobile-first para explorar, calcular y visualizar feriados oficiales — 100% estática y basada en datos.</p>
       <p><sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PWA</code></sub></p>
-      <a href="https://sergioescala.github.io/proximoferiado/">🗺️ Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/proximoferiado">🗄️ Repo ↗</a>
+      <a href="https://sergioescala.github.io/proximoferiado/">🌐 Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/proximoferiado">🗄️ Repo ↗</a>
     </td>
   </tr>
 </table>

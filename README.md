@@ -58,13 +58,13 @@ I bridge the gap between engineering execution and business outcomes: I can go d
       <h4>🇨🇱 ¿Pasamos a Prod?</h4>
       <p>Chilean take on the classic "Should I deploy today?" — a decision helper for devs living on the edge.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
-      <a href="https://pasamosaprod.pages.dev">🗺️ Live ↗</a>
+      <a href="https://pasamosaprod.pages.dev">🌐 Live ↗</a>
     </td>
     <td width="50%" valign="top">
       <h4>⏱️ Todo Timer</h4>
       <p>Visualize your time, organize your tasks, and actually get things done.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
-      <a href="https://todo-timer.pages.dev">🗺️ Live ↗</a>
+      <a href="https://todo-timer.pages.dev">🌐 Live ↗</a>
     </td>
   </tr>
   <tr>
@@ -78,7 +78,7 @@ I bridge the gap between engineering execution and business outcomes: I can go d
       <h4>📅 Próximo Feriado</h4>
       <p>Mobile-first PWA to explore, calculate, and visualize official public holidays — 100% static and data-driven.</p>
       <p><sub><code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>PWA</code></sub></p>
-      <a href="https://sergioescala.github.io/proximoferiado/">🗺️ Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/proximoferiado">🗄️ Repo ↗</a>
+      <a href="https://sergioescala.github.io/proximoferiado/">🌐 Live ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/proximoferiado">🗄️ Repo ↗</a>
     </td>
   </tr>
 </table>
