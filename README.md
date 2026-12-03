@@ -1,7 +1,8 @@
 <div align="center">
   <!-- <img src="https://github.com/sergioescala.png" width="110" style="border-radius:50%"/> -->
   <h1>Sergio</h1>
-  <p>Engineering Manager &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; AI Enthusiast</p>
+  <p>Senior Engineering Manager &nbsp;·&nbsp; Software Engineer &nbsp;·&nbsp; AI Enthusiast</p>
+  <p>🇨🇱 Chile &nbsp;·&nbsp; EM @Haulmer &nbsp;·&nbsp; ex EM @Cuprum / @Talana / @Walmart &nbsp;·&nbsp; ex TL @Falabella &nbsp;·&nbsp; ex SWE @Sodimac / @Groupon</p>
   <p>
     <a href="https://www.linkedin.com/in/sergio-escalante">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
@@ -61,6 +62,11 @@ I bridge the gap between engineering execution and business outcomes: I can go d
       <p>A curated log of my open source contributions across different projects and repositories.</p>
       <a href="https://github.com/sergioescala/contributions">github.com/sergioescala/contributions ↗</a>
     </td>
+    <td width="50%" valign="top">
+      <h4>📅 Próximo Feriado</h4>
+      <p>Mobile-first PWA to explore, calculate, and visualize official public holidays — 100% static and data-driven.</p>
+      <a href="https://sergioescala.github.io/proximoferiado/">sergioescala.github.io/proximoferiado ↗</a>
+    </td>
   </tr>
 </table>
 
@@ -78,22 +84,15 @@ Open to help with Software Engineering — ask me about Java, Microservices, AI,
 
 ### 🛠 Stack
 
-**Languages & Frameworks** — Java, Spring Boot, Spring, SQL, Bash
-
-**Cloud** — AWS, GCP, Azure
-
-**Container Orchestration** — Kubernetes, Docker
-
-**Observability & Monitoring** — Grafana, Prometheus, Datadog, ELK Stack, New Relic
-
-**CI/CD** — GitHub Actions, Jenkins, GitLab CI
-
-**Databases & Caching** — PostgreSQL, MySQL, MongoDB, DynamoDB, Redis
-
-**API** — REST, OpenAPI, gRPC
-
-**Testing** — JUnit5, Mockito, Testcontainers
-
-**Engineering Management** — Jira, Confluence
-
-**AI** — OpenAI, LangChain
+| Category | Technologies |
+| :--- | :--- |
+| **AI** | OpenAI, Claude, Gemini, Cursor, GitHub Copilot, MCP, AI Agents, LangChain |
+| **Languages & Frameworks** | Java, Spring Boot, TypeScript, Next.js, React, Tailwind CSS, SQL, Bash |
+| **Cloud & Hosting** | AWS, GCP, Azure, Cloudflare Pages, GitHub Pages |
+| **Container Orchestration** | Kubernetes, Docker |
+| **Observability & Monitoring** | Grafana, Prometheus, Datadog, ELK Stack, New Relic |
+| **CI/CD** | GitHub Actions, Jenkins, GitLab CI |
+| **Databases & Caching** | PostgreSQL, MySQL, MongoDB, DynamoDB, Redis |
+| **API** | REST, OpenAPI, gRPC |
+| **Testing** | JUnit5, Mockito, Testcontainers, Vitest |
+| **Engineering Management** | Jira, Confluence |
