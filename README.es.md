@@ -55,6 +55,20 @@ Conecto la ejecución técnica con los resultados de negocio: puedo profundizar 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🏙️ Sanhattan 3D</h4>
+      <p>Maqueta 3D interactiva del skyline de Santiago: recorre el Mapocho, cambia la hora y el clima, y mira cómo se enciende la ciudad al atardecer.</p>
+      <p><sub><code>Three.js</code> · <code>WebGL</code> · <code>Web Audio</code></sub></p>
+      <a href="https://sergioescala.github.io/sanhattan/">🌐 Explorar en 3D ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/sanhattan">🗄️ Repo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎄 Navidad y Año Nuevo en Santiago · Pixel Art</h4>
+      <p>Dos escenas interactivas en pixel art de 16 bits: una Nochebuena de verano en Santiago y el conteo de Año Nuevo frente a la Torre Entel.</p>
+      <p><sub><code>HTML5 Canvas</code> · <code>JavaScript</code> · <code>Pixel Art</code></sub></p>
+      <a href="https://sergioescala.github.io/navidad-santiago/">🎄 Navidad ↗</a> &nbsp;·&nbsp; <a href="https://sergioescala.github.io/navidad-santiago/new-year.html">🎆 Año Nuevo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/navidad-santiago">🗄️ Repo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🇨🇱 ¿Pasamos a Prod?</h4>
       <p>Versión chilena del clásico "¿Debería deployar hoy?" — una herramienta de decisión para devs que viven al límite.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
