@@ -56,7 +56,7 @@ Conecto la ejecución técnica con los resultados de negocio: puedo profundizar 
   <tr>
     <td width="50%" valign="top">
       <h4>🏙️ Sanhattan 3D</h4>
-      <p>Maqueta 3D interactiva del skyline de Santiago: recorre el Mapocho, cambia la hora y el clima, y mira cómo se enciende la ciudad al atardecer.</p>
+      <p>Maqueta 3D interactiva del skyline de Santiago, con la Gran Torre Santiago (Costanera Center), Titanium La Portada y las torres de Parque Titanium. Recorre el Mapocho y mira cómo cambia la ciudad con la hora y el clima.</p>
       <p><sub><code>Three.js</code> · <code>WebGL</code> · <code>Web Audio</code></sub></p>
       <a href="https://sergioescala.github.io/sanhattan/">🌐 Explorar en 3D ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/sanhattan">🗄️ Repo ↗</a>
     </td>
