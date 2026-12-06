@@ -55,6 +55,20 @@ I bridge the gap between engineering execution and business outcomes: I can go d
 <table>
   <tr>
     <td width="50%" valign="top">
+      <h4>🏙️ Sanhattan 3D</h4>
+      <p>An interactive 3D model of Santiago’s skyline. Explore the Mapocho riverfront, change the time and weather, and watch the city light up at dusk.</p>
+      <p><sub><code>Three.js</code> · <code>WebGL</code> · <code>Web Audio</code></sub></p>
+      <a href="https://sergioescala.github.io/sanhattan/">🌐 Explore in 3D ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/sanhattan">🗄️ Repo ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎄 Navidad y Año Nuevo en Santiago · Pixel Art</h4>
+      <p>Two interactive 16-bit pixel art scenes: Christmas Eve in the Santiago summer and a New Year’s countdown by Torre Entel.</p>
+      <p><sub><code>HTML5 Canvas</code> · <code>JavaScript</code> · <code>Pixel Art</code></sub></p>
+      <a href="https://sergioescala.github.io/navidad-santiago/">🎄 Christmas ↗</a> &nbsp;·&nbsp; <a href="https://sergioescala.github.io/navidad-santiago/new-year.html">🎆 New Year ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/navidad-santiago">🗄️ Repo ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4>🇨🇱 ¿Pasamos a Prod?</h4>
       <p>Chilean take on the classic "Should I deploy today?" — a decision helper for devs living on the edge.</p>
       <p><sub><code>Web</code> · <code>Cloudflare Pages</code></sub></p>
