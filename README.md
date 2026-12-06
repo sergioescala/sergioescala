@@ -56,7 +56,7 @@ I bridge the gap between engineering execution and business outcomes: I can go d
   <tr>
     <td width="50%" valign="top">
       <h4>🏙️ Sanhattan 3D</h4>
-      <p>An interactive 3D model of Santiago’s skyline. Explore the Mapocho riverfront, change the time and weather, and watch the city light up at dusk.</p>
+      <p>An interactive 3D model of Santiago’s skyline featuring Gran Torre Santiago (Costanera Center), Titanium La Portada, and the Parque Titanium towers. Explore the Mapocho riverfront and see how the city changes with the time and weather.</p>
       <p><sub><code>Three.js</code> · <code>WebGL</code> · <code>Web Audio</code></sub></p>
       <a href="https://sergioescala.github.io/sanhattan/">🌐 Explore in 3D ↗</a> &nbsp;·&nbsp; <a href="https://github.com/sergioescala/sanhattan">🗄️ Repo ↗</a>
     </td>
